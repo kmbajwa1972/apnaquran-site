@@ -85,7 +85,7 @@
 
       <header class="card surah-head">
         <div class="arname ar">${esc(m.name)}</div>
-        <div class="enname">${esc(m.englishName)} · ${esc(m.englishNameTranslation)}</div>
+        <h1 class="enname" style="font:inherit;margin:0">${esc(m.englishName)} · ${esc(m.englishNameTranslation)}</h1>
         <div class="meta">${m.revelationType === 'Meccan' ? 'Makki' : 'Madani'} · ${m.numberOfAyahs} ayahs · Surah ${m.number} of 114</div>
       </header>
 
