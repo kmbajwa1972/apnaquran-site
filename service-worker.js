@@ -2,7 +2,7 @@
  * Quran text API responses are cached only after a successful online response.
  * Prayer times, AI, subscriptions and recitation streams are never cached.
  */
-const CACHE_VERSION = 'apnaquran-pwa-v3';
+const CACHE_VERSION = 'apnaquran-pwa-v4';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 
