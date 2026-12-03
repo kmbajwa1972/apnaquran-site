@@ -17,7 +17,7 @@
   }
   function updateSEO(m) {
     const url = `https://apnaquran.com/surah.html?s=${m.number}`;
-    const desc = `Read Surah ${m.englishName} (${m.englishNameTranslation}) — Surah ${m.number} of the Holy Quran — in Uthmani script with Urdu and English translation, and ayah-by-ayah audio recitation by Qari Saud Al-Shuraim.`;
+    const desc = `Read Surah ${m.englishName} in Arabic with Urdu and English translation, and listen to ayah-by-ayah Quran recitation.`;
     setMeta('link[rel="canonical"]', 'href', url);
     setMeta('meta[name="description"]', 'content', desc);
     setMeta('meta[property="og:title"]', 'content', document.title);
@@ -57,7 +57,7 @@
   /* ---------------- render ---------------- */
   function render() {
     const m = surahData.meta;
-    document.title = `Surah ${m.englishName} (${m.number}) — Al-Quran with Urdu & English Translation`;
+    document.title = `Surah ${m.englishName} | ApnaQuran`;
     updateSEO(m);
     document.documentElement.style.setProperty('--ar-size', settings.arSize + 'px');
 
